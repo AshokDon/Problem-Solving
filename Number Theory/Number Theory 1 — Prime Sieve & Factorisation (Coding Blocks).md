@@ -1,6 +1,6 @@
 # Number Theory - 1
 
-Dec 7, 2026 · @Kiran
+Dec 7, 2026 · @Ashok
 
 ## Topic 1 — Prime Sieve (Sieve of Eratosthenes)
 
