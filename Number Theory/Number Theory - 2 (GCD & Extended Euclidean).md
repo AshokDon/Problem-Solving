@@ -1,6 +1,7 @@
 # Number Theory - 2
 
-Dec 7, 2026 · @Kiran
+Dec 7, 2026 · @Ashok
+
 
 ## Topic 1 — GCD using Euclid's Algorithm
 
